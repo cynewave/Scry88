@@ -1,0 +1,244 @@
+WEBVTT
+
+00:00.700 --> 00:04.369
+What would you put on a screen that's
+four times as wide as it is tall?
+
+00:04.599 --> 00:07.737
+With Scry88, you can turn that little
+strip of space
+
+00:07.737 --> 00:10.573
+into a live dashboard for your Linux
+computer.
+
+00:10.803 --> 00:14.109
+Start with a clock, a couple of gauges,
+and a view of the coast.
+
+00:15.089 --> 00:18.541
+Scry88 is free, open source software for
+the Lian
+
+00:18.541 --> 00:21.852
+Li Universal Screen, eight point eight
+inches.
+
+00:22.082 --> 00:25.559
+Connect the screen with a USB data cable
+and open Setup.
+
+00:25.789 --> 00:27.519
+If you don't have the hardware yet,
+
+00:27.519 --> 00:29.843
+you can explore the designer in the
+simulator.
+
+00:30.823 --> 00:32.811
+The quickest way to get started is to
+
+00:32.811 --> 00:35.068
+pick one of the thirteen included
+themes.
+
+00:35.298 --> 00:38.199
+Let's take a look at three of them,
+starting with Breakwater.
+
+00:38.429 --> 00:40.075
+The clock sits over the sunset,
+
+00:40.075 --> 00:42.888
+with processor and memory readings off
+to the right.
+
+00:43.868 --> 00:45.667
+Mount the screen vertically, and the
+
+00:45.667 --> 00:47.665
+same design takes on a different shape.
+
+00:47.895 --> 00:51.031
+The gauges stack, and the artwork leaves
+room for the boat.
+
+00:51.261 --> 00:55.208
+Breakwater comes with separate artwork
+and layouts for each orientation.
+
+00:56.188 --> 00:58.361
+For something quieter, try Stillwater.
+
+00:58.591 --> 01:01.414
+The dark lettering stands out against
+the pale sky,
+
+01:01.414 --> 01:05.012
+and the mountains give the screen the
+feel of a landscape print.
+
+01:05.242 --> 01:07.034
+You can read the numbers at a glance.
+
+01:08.014 --> 01:10.958
+Meridian pairs deep green with fine
+brass details.
+
+01:11.188 --> 01:14.345
+It's a good starting point if you like a
+classic clock face.
+
+01:14.575 --> 01:16.570
+And just like the other two designs,
+
+01:16.570 --> 01:18.842
+it comes in both portrait and landscape.
+
+01:19.822 --> 01:21.630
+Now let's make a dashboard your own.
+
+01:21.860 --> 01:24.910
+Open Design and select a widget on the
+canvas.
+
+01:25.140 --> 01:27.439
+You can drag it into position, resize
+it,
+
+01:27.439 --> 01:30.410
+and use the guides to line it up with
+its neighbors.
+
+01:31.390 --> 01:34.782
+Suppose you want to keep an eye on a
+temperature while you're gaming.
+
+01:35.012 --> 01:38.254
+Open the data picker and start typing to
+narrow the list.
+
+01:38.484 --> 01:42.218
+The sensors you see here depend on what
+your computer makes available.
+
+01:43.198 --> 01:46.206
+Once you've picked a reading, think
+about what you want to know.
+
+01:46.436 --> 01:48.398
+A number tells you the exact value.
+
+01:48.628 --> 01:51.022
+A gauge shows how close you are to the
+limit,
+
+01:51.022 --> 01:52.938
+and a graph helps you spot a trend.
+
+01:53.918 --> 01:56.435
+You can also change how the text fits
+the space.
+
+01:56.665 --> 01:58.951
+Choose a font installed on your system,
+
+01:58.951 --> 02:01.764
+adjust the size and color, and center
+the text.
+
+02:01.994 --> 02:05.535
+For a clock, try putting the date on its
+own line above the time.
+
+02:06.515 --> 02:09.175
+A picture can work inside a single
+widget, too.
+
+02:09.405 --> 02:12.060
+Move and zoom the image with the text
+and graphics
+
+02:12.060 --> 02:14.397
+visible, so you can see what they'll
+cover.
+
+02:14.627 --> 02:18.317
+For an animated background, use the
+wallpaper for the whole panel.
+
+02:19.297 --> 02:22.860
+When the design looks right, click Try
+to see it on the actual screen.
+
+02:23.090 --> 02:25.611
+It's a temporary preview, so you can
+step back and
+
+02:25.611 --> 02:28.082
+check the size of the lettering from
+your chair.
+
+02:28.312 --> 02:30.957
+Choose Send to panel to save and use the
+layout.
+
+02:31.937 --> 02:34.284
+You don't have to settle on just one
+dashboard.
+
+02:34.514 --> 02:37.649
+Use a schedule to bring up system
+readings during the day,
+
+02:37.649 --> 02:40.189
+then switch to a quieter clock in the
+evening.
+
+02:40.419 --> 02:42.313
+You can also dim the panel at night.
+
+02:43.293 --> 02:45.582
+And what happens when you lock your
+computer?
+
+02:45.812 --> 02:49.567
+In Privacy, you can let each widget
+decide what stays visible.
+
+02:49.797 --> 02:52.160
+Keep the clock and the gauges, for
+example,
+
+02:52.160 --> 02:55.237
+and hide anything you'd prefer other
+people didn't see.
+
+02:56.217 --> 02:58.649
+The terminal stays hidden on lock by
+default.
+
+02:58.879 --> 03:00.956
+Use the locked screen preview to check
+
+03:00.956 --> 03:02.868
+your choices before you walk away.
+
+03:03.098 --> 03:05.585
+If you'd prefer to leave just the date
+and time,
+
+03:05.585 --> 03:08.176
+choose the clock option and pick a face
+you like.
+
+03:09.156 --> 03:10.233
+Ready to try it?
+
+03:10.463 --> 03:15.284
+Visit the Scry88 page on GitHub for the
+installers and the setup guide.
+
+03:15.514 --> 03:18.373
+Pick a theme, try it on your screen, and
+make it yours.
