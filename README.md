@@ -2,7 +2,9 @@
 
 **A Linux dashboard designer for the Lian Li Universal Screen 8.8".**
 
-I wanted to look over at my screen and see the numbers I care about, on a background I actually like. That’s what I built Scry88 for. Pick a dashboard, change what you want and send it to your panel.
+I really like the LIAN LI products and I heard from others how great their products are, especially the universal screen with all the widgets. I bought one, only to find out there was no version for Linux. So I put some effort into building one. I put effort into making it secure, customizable using standard yaml configuration files, compatible with multiple distros, and use as few resources as possible. You can pick dashboards, backgrounds, even a terminal and send it to your panel. 
+If your a linux user like me and want support on linux, take a minute to email them on their support page https://lianli.zendesk.com/hc/en-001/requests/new. 
+
 
 ## Download Scry88 1.0.1
 
@@ -14,11 +16,12 @@ I wanted to look over at my screen and see the numbers I care about, on a backgr
 
 ## A personal note
 
-My wife, Rhia, is fighting stage 4 breast cancer. I’d give anything to take that fight off her shoulders. One thing I can do is ask for help with the cost of her treatment and the travel it takes to get her there.
+My wife, Rhia, is fighting stage 4 breast cancer. With the genetic mutations she has she needs some customized treatment which isn't covered by insurance. I wish I could do more for her but one thing I can do is ask for help with the cost of her treatment and the travel it takes to get her there.
 
-If you’re in a position to help, [please consider donating to Rhia’s GoFundMe](https://www.gofundme.com/f/support-rhias-stage-4-cancer-fight). If you can’t donate, sharing her story with someone you know would mean a lot to us.
+If you happen to know someone who works for one of the major pharmaceutical companies doing the pioneering research, or someone doing clinical trials in breast cancer, or you're friends with a mad scientist or wealthy donor with a big heart, I'd appreciate the hookup. If your in a position to share a few dollars, [please consider donating to Rhia’s GoFundMe](https://www.gofundme.com/f/support-rhias-stage-4-cancer-fight). If you can’t donate, sharing her story with someone you know would mean a lot to us. You know - do good things and good things happen to you :)
 
-Scry88 is free. You don’t owe me anything for using it. Thank you for taking a minute to read about Rhia.
+On that note - Scry88 is free. You don’t owe me anything for using it and I hope you enjoy using it. Please let me know if you find any bugs or have feature requests. Thank you for taking a minute to read about Rhia.
+
 
 ## Pick a look
 
