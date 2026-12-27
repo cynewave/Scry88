@@ -6,6 +6,12 @@ I really like the LIAN LI products and I heard from others how great their produ
 If your a linux user like me and want support on linux, take a minute to email them on their support page https://lianli.zendesk.com/hc/en-001/requests/new. 
 
 
+## [▶ Watch the Scry88 tour (3:21)](https://cynewave.github.io/Scry88/)
+
+[![Watch Scry88 in action — Breakwater dashboard with a sunset, clock and live gauges](https://cynewave.github.io/Scry88/poster.jpg)](https://cynewave.github.io/Scry88/)
+
+See portrait and landscape themes, customize a widget and choose what stays visible when you lock your computer. English captions are available in the player.
+
 ## Download Scry88 1.0.1
 
 [Ubuntu and Debian](https://github.com/cynewave/Scry88/releases/download/v1.0.1/scry88_1.0.1-1_all.deb) · [Fedora](https://github.com/cynewave/Scry88/releases/download/v1.0.1/scry88-1.0.1-1.noarch.rpm) · [Arch Linux](https://github.com/cynewave/Scry88/releases/download/v1.0.1/scry88-1.0.1-1-any.pkg.tar.zst) · [Python wheel](https://github.com/cynewave/Scry88/releases/download/v1.0.1/scry88-1.0.1-py3-none-any.whl) · [Themes](https://github.com/cynewave/Scry88/releases/download/v1.0.1/Scry88-1.0.1-themes.zip) · [Checksums](https://github.com/cynewave/Scry88/releases/download/v1.0.1/SHA256SUMS)
