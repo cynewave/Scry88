@@ -479,7 +479,7 @@ Select a widget and choose **Data → See live readings…**. Filter by device o
 
 ## Framing stills and motion
 
-Choose **Wallpaper → Choose wallpaper…** and select a trusted local PNG, JPG, WebP, GIF, APNG, MP4, MOV, M4V, MKV or WebM. Codec support depends on the installed Pillow and FFmpeg builds. Drag the picture inside the outlined area. Zoom with the slider or mouse wheel. **Fill** covers the screen, **Fit** shows the entire image with dark margins, and **Center** keeps the zoom. Turn on **Show widgets** to check placement. Use **Pause** for motion, then OK. **Wallpaper → Move and zoom…** adjusts it again. **Remove wallpaper** returns to the background color. Use **Save as** to persist the chosen framing.
+Choose **Wallpaper → Choose wallpaper…** and select a trusted local PNG, JPG, WebP, GIF, APNG, MP4, MOV, M4V, MKV or WebM. Codec support depends on the installed Pillow and FFmpeg builds. Drag the picture inside the outlined area. Zoom with the slider or mouse wheel. **Fill** covers the screen, **Fit** shows the entire image with dark margins, and **Center** keeps the zoom. Turn on **Show widgets** to check placement. Use **Pause** for motion, then OK. **Wallpaper → Move and zoom…** adjusts it again. **Wallpaper → Opacity** fades a picture or video toward the dashboard's background color, so widgets are easier to read. At 0% it is not drawn, and the panel does not decode it. The setting belongs to the dashboard, covers both orientations and travels with themes. Scry88 1.0.1 and older cannot open a dashboard with a faded wallpaper; set it back to 100% first. **Remove wallpaper** returns to the background color. Use **Save as** to persist the chosen framing.
 
 A private mapping in the XDG configuration directory under scry88/wallpapers associates the absolute layout filename with its media path and crop. It applies in the designer, preview and explicit display command. Moving the YAML breaks the association. The YAML itself cannot select a media file. Passing --wallpaper overrides the mapping with centered Fill. Save picture captures the current displayed frame. A wallpaper video loops without sound at up to 12 frames per second. Image animation has a minimum frame duration of 1/12 second and may play slower than the original. Only video widgets can play sound.
 
@@ -487,4 +487,12 @@ Use only trusted local files. Playback needs /usr/bin/ffmpeg and /usr/bin/ffprob
 
  The same renderer provides the preview and hardware image. Rotation 90 is the known landscape mounting, 270 inverted, 0 portrait and 180 inverted portrait. Change rotation in YAML within the same aspect, or start with the other example when changing aspect. Selection outlines are editor-only.
 
-The [1.0.1 source archive](https://github.com/cynewave/Scry88/releases/download/v1.0.1/Scry88-1.0.1-source.zip) contains the example files referenced in this guide.
+## Follow the computer's lights
+
+Widget colors can move with a lighting program's spectrum. Create `~/.config/scry88/lights.json`:
+
+    {"follow": true, "settings": "~/.config/spectrum-rgb/config.json"}
+
+The settings file needs `hue_start`, `hue_end`, `cycle_seconds` and `wave_spread`. The lighting program must take its phase from the monotonic clock divided by `cycle_seconds`. Colors change four times a second, only on the panel. The saved dashboard keeps its own colors, and they come back when `follow` is `false`. Colors by value and warnings still apply. Turning off movement also stops this.
+
+The [1.0.2 source archive](https://github.com/cynewave/Scry88/releases/download/v1.0.2/Scry88-1.0.2-source.zip) contains the example files referenced in this guide.

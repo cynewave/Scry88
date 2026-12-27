@@ -52,4 +52,4 @@ A file only holds data. It cannot name a path, address or command, change a dash
 
 New optional fields come with a new version number. Scry88 says so when a file needs a newer version. How long old versions keep working is in [Compatibility](compatibility.md).
 
-The [1.0.1 source archive](https://github.com/cynewave/Scry88/releases/download/v1.0.1/Scry88-1.0.1-source.zip) contains the example files referenced in this guide.
+The [1.0.2 source archive](https://github.com/cynewave/Scry88/releases/download/v1.0.2/Scry88-1.0.2-source.zip) contains the example files referenced in this guide.

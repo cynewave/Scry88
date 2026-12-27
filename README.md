@@ -12,11 +12,11 @@ If your a linux user like me and want support on linux, take a minute to email t
 
 See portrait and landscape themes, customize a widget and choose what stays visible when you lock your computer. English captions are available in the player.
 
-## Download Scry88 1.0.1
+## Download Scry88 1.0.2
 
-[Ubuntu and Debian](https://github.com/cynewave/Scry88/releases/download/v1.0.1/scry88_1.0.1-1_all.deb) · [Fedora](https://github.com/cynewave/Scry88/releases/download/v1.0.1/scry88-1.0.1-1.noarch.rpm) · [Arch Linux](https://github.com/cynewave/Scry88/releases/download/v1.0.1/scry88-1.0.1-1-any.pkg.tar.zst) · [Python wheel](https://github.com/cynewave/Scry88/releases/download/v1.0.1/scry88-1.0.1-py3-none-any.whl) · [Themes](https://github.com/cynewave/Scry88/releases/download/v1.0.1/Scry88-1.0.1-themes.zip) · [Checksums](https://github.com/cynewave/Scry88/releases/download/v1.0.1/SHA256SUMS)
+[Ubuntu and Debian](https://github.com/cynewave/Scry88/releases/download/v1.0.2/scry88_1.0.2-1_all.deb) · [Fedora](https://github.com/cynewave/Scry88/releases/download/v1.0.2/scry88-1.0.2-1.noarch.rpm) · [Arch Linux](https://github.com/cynewave/Scry88/releases/download/v1.0.2/scry88-1.0.2-1-any.pkg.tar.zst) · [Python wheel](https://github.com/cynewave/Scry88/releases/download/v1.0.2/scry88-1.0.2-py3-none-any.whl) · [Themes](https://github.com/cynewave/Scry88/releases/download/v1.0.2/Scry88-1.0.2-themes.zip) · [Checksums](https://github.com/cynewave/Scry88/releases/download/v1.0.2/SHA256SUMS)
 
-[Install and get started](docs/INSTALL.md) · [User guide](docs/guide.md) · [What’s new in 1.0.1](CHANGELOG.md) · [Tested hardware](docs/VALIDATION.md)
+[Install and get started](docs/INSTALL.md) · [User guide](docs/guide.md) · [What’s new in 1.0.2](CHANGELOG.md) · [Tested hardware](docs/VALIDATION.md)
 
 ![Breakwater in landscape, with a clock and two gauges over a speedboat at sunset](docs/images/breakwater-landscape.jpg)
 
@@ -66,10 +66,10 @@ Scry88 runs locally. No account or telemetry. Online data sources are optional. 
 
 ## About the project
 
-**1.0.1 is complete.** This is an independent project. Lian Li does not make or endorse Scry88. The tested panel is 480 × 1920 pixels, USB ID `1cbe:a088`.
+**1.0.2 is complete.** This is an independent project. Lian Li does not make or endorse Scry88. The tested panel is 480 × 1920 pixels, USB ID `1cbe:a088`.
 
 [Security](SECURITY.md) · [Compatibility](docs/compatibility.md) · [Dependencies](docs/DEPENDENCIES.md)
 
 Code is GPL-3.0-or-later. Examples and themes are CC0-1.0. Documentation is CC-BY-4.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
 
-[Download the complete GPL source for 1.0.1](https://github.com/cynewave/Scry88/releases/download/v1.0.1/Scry88-1.0.1-source.zip), including build scripts. GitHub’s automatic archives of this repository contain the documentation and screenshots only.
+[Download the complete GPL source for 1.0.2](https://github.com/cynewave/Scry88/releases/download/v1.0.2/Scry88-1.0.2-source.zip), including build scripts. GitHub’s automatic archives of this repository contain the documentation and screenshots only.

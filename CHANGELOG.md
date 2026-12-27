@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.2
+
+- Set the opacity of the wallpaper with the slider in the Wallpaper menu.
+- The panel can follow the spectrum of the computer's lights. See [the guide](docs/guide.md#follow-the-computers-lights).
+
 ## 1.0.1
 
 - Breakwater, Stillwater and Meridian include original portrait and landscape artwork in Setup and Themes.
