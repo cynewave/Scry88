@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.3
+
+- Keep the panel on when your monitor turns off, under Panel, Screen care. Off at first.
+- Moving wallpapers take less processor time to draw, most of all in Eco, where they are also sharper.
+- Fixed: the window could freeze for good while it opened another one, seen with PySide6.
+
 ## 1.0.2
 
 - Set the opacity of the wallpaper with the slider in the Wallpaper menu.

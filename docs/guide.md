@@ -31,7 +31,7 @@ See [native package instructions](INSTALL.md) for Debian, RPM and Arch builds.
 
 ### Follow desktop power
 
-Normal `scry88 run PROFILE --usb` playback follows Linux monitor power and system sleep automatically. It watches the DRM connectors once per second. After seeing an active monitor, it blanks the panel when all real monitors switch off. A computer started without a monitor can still use the panel. This follows monitor power, not a separate idle timeout or screen lock.
+Normal `scry88 run PROFILE --usb` playback follows Linux monitor power and system sleep automatically. It watches the DRM connectors once per second. After seeing an active monitor, it blanks the panel when all real monitors switch off. A computer started without a monitor can still use the panel. This follows monitor power, not a separate idle timeout or screen lock. To keep the panel on, use **Panel → Screen care → Keep the panel on when my monitor turns off**.
 
 On systems with logind, dbus-python and PyGObject, the runtime requests a short delay to send a black frame at 1% brightness and release the USB interface before sleep. This is the panel's simulated sleep mode. It does not cut USB power. Wake reopens the display on its existing port and reevaluates the active profile and brightness schedule. A scheduled sleep remains in effect. If there is no configured brightness, the normal fallback after blanking is 70%. Set an explicit profile brightness to choose another value.
 
@@ -405,13 +405,15 @@ The settings are in `~/.config/scry88/privacy.json`. If that file is damaged, th
 
 ## Screen care
 
-**Panel → Screen care** has three optional settings:
+**Panel → Screen care** has four optional settings:
 
 - **Never brighter than** limits every brightness, including ones you set by hand.
 - **Dim to … after I am away** needs a desktop that reports idle time. GNOME does. KDE Plasma on Wayland does not, and the page says so. Use **Schedule → Brightness** there.
 - **Move the picture by a few pixels now and then** shifts it by up to 4 pixels every two minutes, less where text would be cut off.
 
-They only lower the brightness and never turn the screen on. The panel still goes dark at once with your monitors.
+- **Keep the panel on when my monitor turns off** is off at first, so the panel goes dark with your monitors. When it is on, the panel still turns off when the computer sleeps, at the times in your brightness schedule, and while locked if you chose that under **Privacy**. Those choices also decide what others can read on the panel while you are away. The panel then uses as much power, processor time and screen life as when you are at the computer, so consider dimming too. Version 1.0.2 and older hide private content if they find this setting, so turn it off before going back to one.
+
+The first three only lower the brightness or move the picture. None of them turns on a screen that you or the schedule turned off.
 
 ## Sound of video widgets
 
@@ -425,7 +427,7 @@ Choose how much Scry88 may do under **Panel → Performance**:
 
 | Mode | Moving pictures | Readings | Decoded size |
 |---|---|---|---|
-| Eco | 8 a second | every 2 seconds | two thirds |
+| Eco | 8 a second | every 2 seconds | two thirds, but full for a video wallpaper that fills the panel |
 | Balanced | 12 a second | every second | full |
 | Performance | 24 a second | twice a second | full |
 
@@ -495,4 +497,4 @@ Widget colors can move with a lighting program's spectrum. Create `~/.config/scr
 
 The settings file needs `hue_start`, `hue_end`, `cycle_seconds` and `wave_spread`. The lighting program must take its phase from the monotonic clock divided by `cycle_seconds`. Colors change four times a second, only on the panel. The saved dashboard keeps its own colors, and they come back when `follow` is `false`. Colors by value and warnings still apply. Turning off movement also stops this.
 
-The [1.0.2 source archive](https://github.com/cynewave/Scry88/releases/download/v1.0.2/Scry88-1.0.2-source.zip) contains the example files referenced in this guide.
+The [1.0.3 source archive](https://github.com/cynewave/Scry88/releases/download/v1.0.3/Scry88-1.0.3-source.zip) contains the example files referenced in this guide.

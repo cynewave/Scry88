@@ -1,4 +1,4 @@
-# Install and use Scry88 1.0.2
+# Install and use Scry88 1.0.3
 
 Scry88 runs on Linux and drives the Lian Li Universal Screen 8.8" over USB. You can design a dashboard and try it in the simulator before connecting a screen.
 
@@ -6,41 +6,41 @@ Scry88 runs on Linux and drives the Lian Li Universal Screen 8.8" over USB. You 
 
 Use a native package for desktop integration, the USB access rule and the optional login service. The targets are Ubuntu 24.04 or newer, Debian 13 or newer, Fedora and Arch Linux. Use Linux 6.2 or newer. Hardware testing has focused on x86-64 and USB ID `1cbe:a088`. See [tested configurations](VALIDATION.md) for the difference between installation tests and physical panel tests.
 
-Download your package below and open a terminal in the folder where you saved it. These locally built packages are unsigned. To check file integrity, download [SHA256SUMS](https://github.com/cynewave/Scry88/releases/download/v1.0.2/SHA256SUMS) into the same folder and run `sha256sum --check --ignore-missing SHA256SUMS`. Look for OK next to your file. This checks file contents, not the identity of the publisher.
+Download your package below and open a terminal in the folder where you saved it. GitHub built and tested these packages from the public source. To check that a download is complete, download [SHA256SUMS](https://github.com/cynewave/Scry88/releases/download/v1.0.3/SHA256SUMS) into the same folder and run `sha256sum --check --ignore-missing SHA256SUMS`. Look for OK next to your file. To check where a package was built, install the [GitHub command line tool](https://cli.github.com), version 2.49 or newer, and run `gh attestation verify FILE --repo cynewave/Scry88-source` with the name of your file. This works for the packages, the Python wheel and the source ZIP, not for the themes ZIP.
 
 ### Ubuntu and Debian
 
-[Download for Ubuntu and Debian](https://github.com/cynewave/Scry88/releases/download/v1.0.2/scry88_1.0.2-1_all.deb)
+[Download for Ubuntu and Debian](https://github.com/cynewave/Scry88/releases/download/v1.0.3/scry88_1.0.3-1_all.deb)
 
 ```bash
-sudo apt install ./scry88_1.0.2-1_all.deb
+sudo apt install ./scry88_1.0.3-1_all.deb
 ```
 
 The package accepts PyQt6 on systems without PySide6. For video, widget sound and desktop lock detection, install `ffmpeg pulseaudio-utils python3-dbus python3-gi` with apt.
 
 ### Fedora
 
-[Download for Fedora](https://github.com/cynewave/Scry88/releases/download/v1.0.2/scry88-1.0.2-1.noarch.rpm)
+[Download for Fedora](https://github.com/cynewave/Scry88/releases/download/v1.0.3/scry88-1.0.3-1.noarch.rpm)
 
 ```bash
-sudo dnf install ./scry88-1.0.2-1.noarch.rpm
+sudo dnf install ./scry88-1.0.3-1.noarch.rpm
 ```
 
 For video, widget sound and desktop integration, the recommended packages are `ffmpeg-free pulseaudio-utils python3-dbus python3-gobject-base`. Available video codecs depend on your FFmpeg build.
 
 ### Arch Linux
 
-[Download for Arch Linux](https://github.com/cynewave/Scry88/releases/download/v1.0.2/scry88-1.0.2-1-any.pkg.tar.zst)
+[Download for Arch Linux](https://github.com/cynewave/Scry88/releases/download/v1.0.3/scry88-1.0.3-1-any.pkg.tar.zst)
 
 ```bash
-sudo pacman -U ./scry88-1.0.2-1-any.pkg.tar.zst
+sudo pacman -U ./scry88-1.0.3-1-any.pkg.tar.zst
 ```
 
 Optional packages include `ffmpeg libpulse python-dbus python-gobject`.
 
 ### Building from source
 
-Download the [1.0.2 corresponding source](https://github.com/cynewave/Scry88/releases/download/v1.0.2/Scry88-1.0.2-source.zip), extract it and follow `docs/INSTALL.md` inside the archive for build instructions.
+Download the [1.0.3 corresponding source](https://github.com/cynewave/Scry88/releases/download/v1.0.3/Scry88-1.0.3-source.zip), extract it and follow `docs/INSTALL.md` inside the archive for build instructions.
 
 ## Verify the install
 
@@ -50,7 +50,7 @@ scry88 check-profile /usr/share/scry88/examples/evening.scryprofile
 scry88 run /usr/share/scry88/examples/day.scryprofile --frames 1 --output /tmp/scry88-preview.png
 ```
 
-Expect version 1.0.2 and a preview image. These checks don't send anything to USB. If the version is wrong, run `type -a scry88` to check for an older launcher earlier in your path.
+Expect version 1.0.3 and a preview image. These checks don't send anything to USB. If the version is wrong, run `type -a scry88` to check for an older launcher earlier in your path.
 
 ## Put your first dashboard on the screen
 
